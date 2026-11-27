@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Artistas – MAM</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body data-pagina="artistas">
+    <div id="cabecalho"></div>
+    <main class="container secao">
+        <hr class="linha">
+        <h1 class="titulo-secao" data-texto="menu_artistas">artistas</h1>
+        <section class="painel-filtros" data-aria="filtros_aria" aria-label="Filtros">
+            <label class="form-label fw-semibold" for="filtroInput" data-texto="buscar_artista">Buscar por artista</label>
+            <input type="search" class="form-control" id="filtroInput" data-placeholder="digite_nome" placeholder="Digite o nome">
+        </section>
+        <div class="area-contador"><p id="contador" aria-live="polite"></p></div>
+        <div class="row g-4" id="tela"></div>
+    </main>
+    <div id="rodape"></div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="dados.js"></script>
+    <script src="i18n-service.js"></script>
+    <script src="auth-service.js"></script>
+    <script src="registros-service.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
