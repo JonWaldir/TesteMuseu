@@ -67,7 +67,7 @@ const dadosSite = {
         endereco: "Av. Pedro Álvares Cabral, s/nº – Parque Ibirapuera, São Paulo",
         horario: "Terça a domingo, das 10h às 18h (confirmar)",
         ingressos: "https://mam.org.br",
-        instagram: "https://www.instagram.com/mam_sp/",
+        instagram: "https://www.instagram.com/mamsaopaulo/",
         sobre: [
             "O MAM aproxima as pessoas da arte moderna e contemporânea, criando experiências que vão além da contemplação das obras.",
             "Exposições, atividades educativas e projetos estimulam reflexões, diálogos e diferentes formas de interpretação artística.",
